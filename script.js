@@ -1,1 +1,1 @@
-document.getElementById("titulo").innerText = "Hola mundo";
+document.getElementById("titulo").innerText = "BBB";
